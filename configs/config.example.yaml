@@ -1,0 +1,17 @@
+database:
+  path: /home/sdevrajk/projects/movie-club/data/films.db
+  auto_init: true
+display:
+  color_enabled: true
+  table_max_width: 140
+  poster_thumbnail_width: 50
+storage:
+  external_drive_path: /mnt/e/Videos/MovieLibrary
+  posters_subdir: posters
+  films_subdir: films
+  new_movies_subdir: new_movies
+tmdb:
+  api_key: YOUR_TMDB_API_KEY_HERE
+  language: en-US
+default_language: en
+default_country: CA
