@@ -1,7 +1,7 @@
 """Directory snapshot tool for scanning external drives.
 
-Creates a JSON manifest of the directory structure that can be processed
-by Claude Code without direct filesystem access.
+Creates a JSON manifest of the directory structure so it can be processed
+without direct filesystem access.
 """
 
 import json

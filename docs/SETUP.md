@@ -1,69 +1,47 @@
-# Movie Club - Development Setup
+# Movie Club — Development Setup
 
 ## Prerequisites
 
 - Python 3.9+
 - SQLite3
-- Claude API key
-- TMDb/IMDb API access (optional, for metadata fetching)
+- TMDb API key (optional, for metadata fetching)
 
 ## Installation
 
-*(To be populated)*
+```bash
+python -m venv venv
+source venv/bin/activate          # On Windows: venv\Scripts\activate
+pip install -e .
+```
+
+## Configuration
+
+Copy the example config and fill in your values:
+
+```bash
+cp configs/config.example.yaml configs/config.yaml
+```
+
+Set your TMDb API key and external-drive path in `configs/config.yaml`.
 
 ## Project Structure
 
 ```
 movie-club/
-├── scripts/           # Main application
+├── src/movie_club/    # Application package
+├── scripts/           # Import pipeline scripts
 ├── configs/           # Configuration templates
-├── data/              # Local database schemas
-└── tests/             # Test suite (when created)
+├── data/              # Local database and snapshots
+└── tests/             # Test suite
 ```
 
-## Configuration
-
-Create a `.env` file with:
-```
-CLAUDE_API_KEY=your_key_here
-TMDB_API_KEY=optional
-IMDB_API_KEY=optional
-EXTERNAL_DRIVE_PATH=/path/to/external/drive
-```
-
-## Development Workflow
-
-*(To be populated)*
-
-## Common Development Commands
-
-*(To be populated)*
-
-## Debugging
-
-Use Python debugger in VSCode:
-```bash
-python -m debugpy --listen 5678 --wait-for-client scripts/main.py
-```
-
-## Dependencies
-
-*(To be populated)*
-
-## Troubleshooting
-
-*(To be populated)*
-
-## Virtual Environment Setup
+## Running Tests
 
 ```bash
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-pip install -r requirements.txt
+pytest tests/ -v
 ```
 
 ## Helpful Resources
 
 - [SQLite Documentation](https://www.sqlite.org/docs.html)
-- [Claude API Docs](https://claude.ai/api)
 - [TMDb API](https://www.themoviedb.org/settings/api)

@@ -231,7 +231,7 @@ Identifies non-film files using pattern matching:
 
 ## File Organization
 
-**WSL Layout** (`/home/sdevrajk/projects/movie-club/`):
+**Project Layout**:
 ```
 src/movie_club/          ← Production code (2000+ lines)
   ├── cli.py             ← CLI entry point
@@ -265,11 +265,11 @@ MovieLibrary/
 
 ```yaml
 database:
-  path: /home/sdevrajk/projects/movie-club/data/films.db
+  path: data/films.db
   auto_init: true
 
 storage:
-  external_drive_path: /mnt/e/Videos/MovieLibrary
+  external_drive_path: /path/to/external/drive
   posters_subdir: posters
   films_subdir: films
   new_movies_subdir: new_movies
@@ -322,7 +322,7 @@ movie config show  # Display all settings
 
 ## Planned Integrations (Not Yet Implemented)
 
-### Claude LLM API
+### Natural-Language Recommendations
 - Natural language query parser: `"find films about climate change, rated >7, non-English"`
 - Parse query → extract filters (keywords, rating, language)
 - Translate to `Database.get_all_films(filters)` call
@@ -349,7 +349,7 @@ movie config show  # Display all settings
 
 **Run Tests**:
 ```bash
-cd /home/sdevrajk/projects/movie-club
+cd movie-club
 pytest tests/ -v --cov=src/movie_club --cov-report=html
 ```
 

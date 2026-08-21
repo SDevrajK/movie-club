@@ -1,12 +1,12 @@
 database:
-  path: /home/sdevrajk/projects/movie-club/data/films.db
+  path: data/films.db
   auto_init: true
 display:
   color_enabled: true
   table_max_width: 140
   poster_thumbnail_width: 50
 storage:
-  external_drive_path: /mnt/e/Videos/MovieLibrary
+  external_drive_path: /path/to/external/drive
   posters_subdir: posters
   films_subdir: films
   new_movies_subdir: new_movies

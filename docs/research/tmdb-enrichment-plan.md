@@ -129,7 +129,7 @@ sqlite3 data/films.db "SELECT COUNT(*) FROM films WHERE plot_summary IS NOT NULL
 - **118 films missing year** → enriched from TMDb
 - **0 films with plot** → 370+ with plot summaries
 - **Rich metadata** for search and filtering
-- **Foundation** for Claude LLM suggestions
+- **Foundation** for natural-language film suggestions
 
 ## TMDb API Reference
 

@@ -49,3 +49,7 @@ configs/config.yaml
 # OS
 .DS_Store
 Thumbs.db
+
+# AI assistant configuration (not part of the project)
+.claude/
+CLAUDE.md

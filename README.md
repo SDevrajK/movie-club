@@ -1,6 +1,6 @@
 # Movie Club
 
-A command-line film library management system with intelligent recommendations powered by Claude LLM.
+A command-line film library management system with natural-language film recommendations.
 
 **Status**: In Development
 
@@ -16,7 +16,7 @@ Movie Club is a personal film library management tool that:
 **Storage**: Hybrid model
 - Metadata (IMDb/TMDb info, ratings, keywords) → SQLite database
 - Movie files & posters → External hard drive
-**Interface**: Command-line + Claude LLM suggestions skill
+**Interface**: Command-line + natural-language suggestions
 
 ## Quick Start
 
@@ -43,21 +43,21 @@ movie search "tokyo"
 
 ```
 movie-club/
-├── CLAUDE.md           # Technical guidance and session context
 ├── README.md           # This file
 ├── docs/
-│   ├── prd/           # Product Requirement Documents
-│   ├── tasks/         # Task lists
+│   ├── ARCHITECTURE.md # System design
 │   └── research/      # Research and design notes
-├── scripts/           # Main application scripts
-├── configs/           # Configuration files
-├── data/              # Local data (database schemas, samples)
+├── scripts/           # Import pipeline scripts
+├── configs/           # Configuration templates
+├── data/              # Local data (database, snapshots)
 └── results/           # Output and logs
 ```
 
 ## Installation
 
-*(To be added)*
+```bash
+pip install -e .
+```
 
 ## Contact
 
